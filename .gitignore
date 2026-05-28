@@ -1,0 +1,7 @@
+data/deals_*.json
+data/seen_ads.json
+logs/
+__pycache__/
+*.pyc
+.env
+config.local.json

@@ -1,0 +1,6 @@
+{
+  "entry_point": "run.py",
+  "schedule": "0 */2 * * *",
+  "description": "Avto.net car deal finder",
+  "default_args": "--budget-min 500 --budget-max 5000 --brand popular --year-min 2010"
+}

@@ -1,0 +1,76 @@
+{
+  "_comment": "Avto.net Car Flipper - Configuration",
+  
+  "search": {
+    "brands": ["popular"],
+    "models": [],
+    "price_min": 500,
+    "price_max": 5000,
+    "year_min": 2010,
+    "year_max": 2025,
+    "km_max": 250000,
+    "fuel_type": 0,
+    "seller_type": 2,
+    "country": 0,
+    "sort_by": "newest"
+  },
+
+  "deal_scoring": {
+    "enabled": true,
+    "min_score": 50,
+    "max_results": 50,
+    "weights": {
+      "price_weight": 0.30,
+      "km_weight": 0.20,
+      "year_weight": 0.15,
+      "brand_popularity": 0.15,
+      "private_seller": 0.10,
+      "fresh_listing": 0.10
+    },
+    "popular_brands": [
+      "Volkswagen", "Škoda", "Renault", "Opel", "Ford",
+      "Audi", "BMW", "Peugeot", "Citroën", "Dacia",
+      "Toyota", "Hyundai", "Kia", "Fiat", "Seat",
+      "Mercedes-Benz", "Suzuki", "Mazda", "Honda", "Nissan"
+    ],
+    "high_margin_models": {
+      "Volkswagen": ["Golf", "Polo", "Passat", "Tiguan"],
+      "Renault": ["Clio", "Megane", "Captur"],
+      "Škoda": ["Octavia", "Fabia", "Superb"],
+      "Opel": ["Astra", "Corsa"],
+      "Ford": ["Focus", "Fiesta", "Kuga"],
+      "Peugeot": ["208", "308", "2008"],
+      "Dacia": ["Sandero", "Duster", "Logan"],
+      "Toyota": ["Yaris", "Corolla", "Aygo"],
+      "Hyundai": ["i10", "i20", "Tucson"],
+      "Kia": ["Rio", "Sportage", "Ceed"]
+    }
+  },
+
+  "email": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "smtp_user": "your-email@gmail.com",
+    "smtp_pass": "your-app-password",
+    "from_addr": "your-email@gmail.com",
+    "to_addrs": ["your-phone-number@sms-gateway.com", "friend@email.com"],
+    "subject_prefix": "[Avto Deal]"
+  },
+
+  "storage": {
+    "data_dir": "data",
+    "seen_ads_file": "seen_ads.json",
+    "deals_history": "deals_history.json",
+    "export_csv": true,
+    "export_json": true
+  },
+
+  "scraper": {
+    "headless": true,
+    "cloudflare_wait": 18,
+    "results_per_page": 48,
+    "max_pages": 10,
+    "request_delay": 2
+  }
+}
